@@ -23,3 +23,13 @@ npm install typescript ts-node @types/node @types/express --save-dev
 ```bat
 npx tsc --init
 ```
+
+```json
+//config the output directory in tsconfig.json
+{
+  "compilerOptions": {
+    ...
+    "outDir": "./build",
+  }
+}
+```
