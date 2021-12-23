@@ -1,5 +1,5 @@
-## Step by Step to make a server
-1. Setup project
+# Step by Step to make a server
+## 1. Setup project
 
 From `server` directory, run the following command to generate `package.json`
 
@@ -7,9 +7,9 @@ From `server` directory, run the following command to generate `package.json`
 npm init -y
 ```
 
-2. Add dependencies
+## 2. Add dependencies
 
-> a. TypeScript and Express framework
+### a. TypeScript and Express framework
 
 + Install TypeScript and express framework
 
@@ -34,7 +34,7 @@ npx tsc --init
 }
 ```
 
-b. Config setting to debug
+### b. Config VC code to debug
 
 + Install tsc-watch
 
