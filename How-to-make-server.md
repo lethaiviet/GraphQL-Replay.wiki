@@ -3,11 +3,15 @@
 
 From `server` directory, run the following command to generate `package.json`
 
-`npm init -y`
+```bat
+npm init -y
+```
 
 2. Add dependencies
 
 > a. TypeScript and Express framework
 
-`npm install express`
-`npm install typescript ts-node @types/node @types/express --save-dev`
+```bat
+npm install express
+npm install typescript ts-node @types/node @types/express --save-dev
+```
