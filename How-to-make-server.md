@@ -33,3 +33,54 @@ npx tsc --init
   }
 }
 ```
+
+b. Config setting to debug
+
++ Install tsc-watch
+
+```bat
+npm install tsc-watch --save-dev
+```
+
++ Add field "dev-watch" to the `package.json` file
+
+```json
+  "scripts": {
+    "dev-watch": "tsc-watch --onSuccess \"node build/index.js\""
+  }
+```
++ Run debug on VS code
+
+<details><summary>The way 1</summary>
+
+> Click `Debug` button > Select `dev-watch`
+> > ![The way 1](https://user-images.githubusercontent.com/59600580/147229757-1aef6854-13bd-4795-8806-a00d92daacdc.png)
+
+</details>
+
+<details><summary>The way 2</summary>
+
+> Click `Run and Debug` > Click `Create a launch.json file`
+> > ![image](https://user-images.githubusercontent.com/59600580/147230051-80d7e300-68fd-4694-a268-178c85094d2e.png)
+
+> Copy and paste with the content below
+> >```json
+> > //launch.json
+> > {
+> >     "version": "0.2.0",
+> >     "configurations": [
+> >         {
+> >             "type": "node-terminal",
+> >             "name": "Debug",
+> >             "request": "launch",
+> >             "command": "npm run dev-watch",
+> >             "cwd": "${workspaceFolder}"
+> >         }
+> >     ]
+> > }
+> > ```
+
+> Finally, Click `Debug`
+> >![image](https://user-images.githubusercontent.com/59600580/147231804-acd0ed7f-5c64-4fdd-be72-72757f01618e.png)
+
+</details>
