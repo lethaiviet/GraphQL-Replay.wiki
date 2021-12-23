@@ -11,7 +11,15 @@ npm init -y
 
 > a. TypeScript and Express framework
 
++ Install TypeScript and express framework
+
 ```bat
-npm install express
+npm install express --save
 npm install typescript ts-node @types/node @types/express --save-dev
+```
+
++ Config TypeScript
+
+```bat
+npx tsc --init
 ```
