@@ -85,4 +85,11 @@ npm install tsc-watch --save-dev
 
 </details>
 
-NOTE: We can pick one of 3 ways on [here](https://devimalplanet.com/how-to-build-and-run-typescript-watch-mode)
+NOTE: We can pick one of 3 ways on [here](https://devimalplanet.com/how-to-build-and-run-typescript-watch-mode).
+
+### c. Install `Not a real DB` lib
+- a fake Database for node.js that stores data in local JSON files.
+
+```bat
+npm install notarealdb --save
+```
