@@ -84,3 +84,5 @@ npm install tsc-watch --save-dev
 > >![image](https://user-images.githubusercontent.com/59600580/147231804-acd0ed7f-5c64-4fdd-be72-72757f01618e.png)
 
 </details>
+
+NOTE: We can pick one of 3 ways on [here](https://devimalplanet.com/how-to-build-and-run-typescript-watch-mode)
