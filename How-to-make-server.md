@@ -93,3 +93,10 @@ NOTE: We can pick one of 3 ways on [here](https://devimalplanet.com/how-to-build
 ```bat
 npm install notarealdb --save
 ```
+
+### d. Add [dotenv](https://www.npmjs.com/package/dotenv) lib 
+- Read all ENV variables from file .env
+
+```bat
+npm install dotenv --save
+```
